@@ -21,7 +21,7 @@ DEFAULTS = {
     'LoadAtStartup': True, 'StartInShowRoom': False,
     # new documents
     'AutoScene': True, 'StartRig': 'Three-point', 'AutoGrid': True, 'AutoGroundPlane': False,
-    'AutoSceneOnOpen': False,
+    'AutoSceneOnOpen': True,
     # default scene
     'DefShadows': True, 'DefShadowQuality': 'High', 'DefShadowDarkness': 0.5,
     'DefShadowSoftness': 0.3, 'DefCatcher': False, 'DefAO': True, 'DefAOQuality': 'High',
@@ -36,7 +36,7 @@ DEFAULTS = {
     'PanelGeometry': '', 'PanelEasing': 'OutQuart', 'PanelAnimMs': 200, 'KeepOpenOnTask': True,
     'ShowOnSelection': True,
     # feature timeline of the Part Design Body
-    'FeatureTimeline': False, 'TimelineIcons': 'Medium', 'TimelineWidth': 0,
+    'FeatureTimeline': True, 'TimelineIcons': 'Medium', 'TimelineWidth': 0,
     'TimelinePinned': True,
     'QmlProperties': True, 'SectionStyle': 'Flat', 'UserTextureDir': '',
     'DefGridStyle': 'Grid', 'TableRows': True,
